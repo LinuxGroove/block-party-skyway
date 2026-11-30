@@ -68,6 +68,10 @@ Run the script check and the tests before every commit. A new `class_name` needs
 - Controller first: every move works on a pad, and the mouse and keyboard always work too.
 - Player-facing text is plain and short, in the game's words (islands, courses, stars, gems, the Skyway), and names moves by their action (Jump, Run, Crouch, Dive), not by a button.
 
+## License
+
+GPL-3.0-or-later, switched from MIT on 2026-11-30 before any release. Files carry no per-file header; `LICENSE` covers them. Vendored and third-party code and assets keep their own licenses and notices. Keep `LICENSE`, `CREDITS.md`, the About page and the snap's `license:` in step.
+
 ## Releases
 
 Pushing to `main` builds the snap and publishes it to the `edge` channel; a GitHub release publishes to `candidate`. The **Windows and macOS** workflow (`desktop.yml`) exports both from Linux with the `Windows Desktop` and `macOS` presets: pushes to `main` keep the zips as artifacts for 5 days, and releases get them attached. They aren't signed by Microsoft or Apple, and the release notes tell players how to open them. CI injects the server key from the `GAME_SERVER_KEY` secret, so never commit the real key; `SERVER_KEY` stays `defaultkey` in git.
